@@ -1,17 +1,17 @@
-# 🌸 Iris Species Classification (End-to-End ML)
+#  Iris Species Classification (End-to-End ML)
 
 This project performs a comprehensive **Exploratory Data Analysis (EDA)** and builds a **Machine Learning model** to classify Iris flower species (Setosa, Versicolor, and Virginica) based on their sepal and petal measurements.
 
 ---
 
-## 🚀 Key Features of this Project
+##  Key Features of this Project
 * **Data Visualization:** Used `Seaborn` and `Matplotlib` for distribution and relationship analysis (Boxenplots, Violin plots, Scatter plots).
 * **Robust Preprocessing:** Followed industry-standard practices by performing **Feature Scaling (StandardScaler)** and **Label Encoding** *after* the Train-Test Split to avoid **Data Leakage**.
 * **Predictive Modeling:** Implemented a **Logistic Regression** model for multi-class classification.
 
 ---
 
-## 📊 Exploratory Data Analysis (Insights)
+##  Exploratory Data Analysis (Insights)
 During the analysis, I observed:
 * **Setosa** is easily separable from the other two species based on petal length and width.
 * **Versicolor and Virginica** have some overlap but can be distinguished using scaled features.
@@ -19,7 +19,7 @@ During the analysis, I observed:
 
 ---
 
-## 🛠️ Tech Stack & Libraries
+##  Tech Stack & Libraries
 - **Language:** Python 
 - **Libraries:** - `Pandas` (Data Manipulation)
   - `NumPy` (Numerical Operations)
@@ -28,7 +28,7 @@ During the analysis, I observed:
 
 ---
 
-## 📈 Project Workflow
+##  Project Workflow
 1. **Data Loading:** Importing the Iris dataset.
 2. **EDA:** Visualizing class balance with Pie charts and Countplots.
 3. **Data Splitting:** Using `train_test_split` (80/20 ratio).
@@ -39,12 +39,12 @@ During the analysis, I observed:
 
 ---
 
-## 🏁 Results
+##  Results
 - **Model Accuracy:** `1.0` (100% on the Iris test set).
 - **Key Learning:** The importance of proper scaling and the "Fit on Train, Transform on Test" rule.
 
 ---
 
-## 👨‍💻 Author
+##  Author
 **[Ujjawal kumar sah]**
 *BCA Student | Aspiring Data Analyst*
